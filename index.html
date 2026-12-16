@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tally &amp; Thread: invoicing and time tracking for freelance designers</title>
+  <meta name="description" content="Track time against each client and turn it into a GST-ready invoice in one click. Built for freelance designers who bill by the hour.">
+  <meta name="theme-color" content="#F1ECE2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231A1714'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23F1ECE2' stroke-width='3' fill='none'/%3E%3Cpath d='M9 26h14' stroke='%23D9481F' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@100..800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="wordmark" href="#top">Tally <span class="wordmark__amp">&amp;</span> Thread</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list" role="list">
+          <li><a class="link" href="#features">Features</a></li>
+          <li><a class="link" href="#how">How it works</a></li>
+          <li><a class="link" href="#pricing">Pricing</a></li>
+          <li><a class="link" href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--sm site-header__cta" href="#start" data-magnetic><span class="btn__label">Start free</span></a>
+      <button class="menu-toggle" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu" data-menu-open>
+        <span class="visually-hidden">Open menu</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="menu" id="menu" aria-label="Menu" data-menu>
+    <div class="container menu__inner">
+      <div class="menu__top">
+        <span class="wordmark" aria-hidden="true">Tally <span class="wordmark__amp">&amp;</span> Thread</span>
+        <button class="menu__close" type="button" data-menu-close>
+          <span class="visually-hidden">Close menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+      </div>
+      <nav aria-label="Menu">
+        <ul class="menu__list" role="list">
+          <li style="--i:0"><a href="#features"><span class="menu__name">Features</span><span class="menu__page" aria-hidden="true">B1</span></a></li>
+          <li style="--i:1"><a href="#how"><span class="menu__name">How it works</span><span class="menu__page" aria-hidden="true">B2</span></a></li>
+          <li style="--i:2"><a href="#pricing"><span class="menu__name">Pricing</span><span class="menu__page" aria-hidden="true">B3</span></a></li>
+          <li style="--i:3"><a href="#faq"><span class="menu__name">FAQ</span><span class="menu__page" aria-hidden="true">B4</span></a></li>
+        </ul>
+      </nav>
+      <div class="menu__foot" style="--i:4">
+        <a class="btn btn--primary" href="#start"><span class="btn__label">Start free</span></a>
+        <p class="label">Free for 30 days. No card needed.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main">
+    <!-- 2. Front page: nameplate, dateline, lead story, the live invoice -->
+    <section class="front" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="nameplate">
+          <p class="nameplate__ear">Free for 30 days<br>No card needed</p>
+          <p class="nameplate__title">Tally <span class="nameplate__amp">&amp;</span> Thread</p>
+          <p class="nameplate__ear nameplate__ear--end">GST 18%<br>USD/INR 85.00</p>
+        </div>
+        <p class="dateline">
+          <span>Vol. 1, No. 412</span>
+          <span class="dateline__tag">Invoicing and time tracking for freelance designers</span>
+          <time datetime="2026-12-15">Pune, Tuesday 15 December 2026</time>
+        </p>
+
+        <div class="front__grid">
+          <h1 class="lead__title" id="hero-title" data-reveal><span class="lead__line">Hours in,</span> <span class="lead__line"><em>invoices</em> out.</span></h1>
+
+          <div class="lead" data-reveal>
+            <p class="lead__deck">Track time against each client, then turn it into a GST-ready invoice in one click.</p>
+            <div class="lead__body">
+              <p>Every hour you log belongs to a client and a project. At month end, Tally &amp; Thread turns those hours into line items on a draft invoice, with GST already worked out.</p>
+              <p>Check the draft, send it as a PDF with a UPI link, and a reminder follows if it isn’t paid on time. The first thirty days are free, and no card is needed.</p>
+            </div>
+            <div class="lead__actions">
+              <a class="btn btn--primary" href="#start" data-magnetic><span class="btn__label">Start free</span></a>
+              <a class="btn btn--ghost" href="#pricing"><span class="btn__label">See pricing</span></a>
+            </div>
+          </div>
+
+          <div class="exhibit" data-reveal>
+            <div class="invoice" data-invoice>
+              <fieldset class="invoice__controls">
+                <legend class="label">Edit the invoice</legend>
+                <div class="invoice__fields">
+                  <div class="field field--wide">
+                    <label class="label" for="inv-client">Client</label>
+                    <input class="field__input" id="inv-client" name="client" type="text" value="Oxbow &amp; Ash" maxlength="40" autocomplete="off" spellcheck="false">
+                  </div>
+                  <div class="field">
+                    <label class="label" for="inv-hours">Hours</label>
+                    <input class="field__input" id="inv-hours" name="hours" type="number" value="24" min="0" max="999" step="0.5" inputmode="decimal">
+                  </div>
+                  <div class="field">
+                    <label class="label" for="inv-rate">Rate, ₹ per hour</label>
+                    <input class="field__input" id="inv-rate" name="rate" type="number" value="2400" min="0" max="99999" step="50" inputmode="numeric">
+                  </div>
+                </div>
+              </fieldset>
+
+              <div class="invoice__sheet" role="group" aria-labelledby="inv-title">
+                <div class="invoice__head">
+                  <p class="invoice__title" id="inv-title">Tax invoice</p>
+                  <p class="label">No. TT-0412</p>
+                </div>
+                <dl class="invoice__meta">
+                  <div><dt class="label">From</dt><dd>Mira Kulkarni Design<span class="invoice__gstin">GSTIN 27AAKPK4312M1Z6</span></dd></div>
+                  <div><dt class="label">Billed to</dt><dd data-out="client">Oxbow &amp; Ash</dd></div>
+                  <div><dt class="label">Issued</dt><dd class="num">15 Dec 2026</dd></div>
+                  <div><dt class="label">Due</dt><dd class="num">14 Jan 2027</dd></div>
+                </dl>
+                <table class="invoice__table">
+                  <caption class="visually-hidden">Line items and totals</caption>
+                  <thead>
+                    <tr><th scope="col" class="label">Description</th><th scope="col" class="label">Amount</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Design &amp; art direction <span class="invoice__calc num" data-out="calc">24 h × ₹2,400.00</span></td>
+                      <td class="num" data-out="line">₹57,600.00</td>
+                    </tr>
+                    <tr>
+                      <td>Typeface licence <span class="invoice__calc num">1 × ₹3,200.00</span></td>
+                      <td class="num">₹3,200.00</td>
+                    </tr>
+                  </tbody>
+                  <tfoot>
+                    <tr><th scope="row">Subtotal</th><td class="num" data-out="subtotal">₹60,800.00</td></tr>
+                    <tr><th scope="row">GST <span class="num">18%</span></th><td class="num" data-out="gst">₹10,944.00</td></tr>
+                    <tr class="invoice__total"><th scope="row">Total due</th><td class="num" data-out="total">₹71,744.00</td></tr>
+                  </tfoot>
+                </table>
+                <div class="invoice__words">
+                  <p class="label">Amount in words</p>
+                  <p data-out="words">Rupees seventy-one thousand seven hundred forty-four only</p>
+                </div>
+                <p class="invoice__foot label"><span>E. &amp; O. E.</span><span>Subject to Pune jurisdiction</span></p>
+                <p class="visually-hidden" aria-live="polite" data-out="announce"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Studios, set as a market ticker -->
+    <section class="ticker" aria-labelledby="ticker-title">
+      <div class="container ticker__inner">
+        <h2 class="ticker__title label" id="ticker-title">Billed this month</h2>
+        <div class="marquee" data-marquee>
+          <div class="marquee__track">
+            <ul class="marquee__list" role="list">
+              <li class="quote"><span class="studio studio--a">Oxbow &amp; Ash</span> <span class="quote__fig">₹3,42,000</span> <span class="quote__dir quote__dir--up" aria-hidden="true">▲</span><span class="visually-hidden">, up on last month</span></li>
+              <li class="quote"><span class="studio studio--b">Studio Mallow</span> <span class="quote__fig">₹1,18,500</span> <span class="quote__dir quote__dir--up" aria-hidden="true">▲</span><span class="visually-hidden">, up on last month</span></li>
+              <li class="quote"><span class="studio studio--c">Kerning Hall</span> <span class="quote__fig">₹24,000</span> <span class="quote__dir quote__dir--down" aria-hidden="true">▼</span><span class="visually-hidden">, down on last month</span></li>
+              <li class="quote"><span class="studio studio--d">Marigold Type</span> <span class="quote__fig">₹2,06,000</span> <span class="quote__dir quote__dir--up" aria-hidden="true">▲</span><span class="visually-hidden">, up on last month</span></li>
+              <li class="quote"><span class="studio studio--e">Northbank Press</span> <span class="quote__fig">₹88,400</span> <span class="quote__dir quote__dir--up" aria-hidden="true">▲</span><span class="visually-hidden">, up on last month</span></li>
+            </ul>
+            <ul class="marquee__list" role="list" aria-hidden="true">
+              <li class="quote"><span class="studio studio--a">Oxbow &amp; Ash</span> <span class="quote__fig">₹3,42,000</span> <span class="quote__dir quote__dir--up">▲</span></li>
+              <li class="quote"><span class="studio studio--b">Studio Mallow</span> <span class="quote__fig">₹1,18,500</span> <span class="quote__dir quote__dir--up">▲</span></li>
+              <li class="quote"><span class="studio studio--c">Kerning Hall</span> <span class="quote__fig">₹24,000</span> <span class="quote__dir quote__dir--down">▼</span></li>
+              <li class="quote"><span class="studio studio--d">Marigold Type</span> <span class="quote__fig">₹2,06,000</span> <span class="quote__dir quote__dir--up">▲</span></li>
+              <li class="quote"><span class="studio studio--e">Northbank Press</span> <span class="quote__fig">₹88,400</span> <span class="quote__dir quote__dir--up">▲</span></li>
+            </ul>
+          </div>
+        </div>
+        <button class="ticker__toggle label" type="button" data-marquee-toggle><span data-marquee-word>Pause</span><span class="visually-hidden"> the studio list</span></button>
+      </div>
+    </section>
+
+    <!-- 4. Features, set as four stories -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <p class="folio" aria-hidden="true"><span class="folio__page">B1</span><span>Features</span><span class="folio__paper">Tally &amp; Thread, Tuesday 15 December 2026</span></p>
+        <div class="section-head" data-reveal>
+          <h2 class="section-title" id="features-title">Everything between the last revision and the payment.</h2>
+        </div>
+
+        <div class="stories">
+          <article class="story story--timer" aria-labelledby="f1-title" data-reveal>
+            <h3 class="story__title" id="f1-title">Start the clock from anywhere.</h3>
+            <p class="story__text">One click starts a timer against a client and project. Stop it and the entry lands on that client’s next invoice.</p>
+            <div class="demo timer" data-timer>
+              <p class="label">Oxbow &amp; Ash, packaging</p>
+              <p class="timer__display" role="timer" data-timer-display>00:00:00</p>
+              <div class="timer__row">
+                <button class="btn btn--ghost timer__btn" type="button" data-timer-btn>
+                  <svg class="icon icon--play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5l12 7-12 7z"/></svg>
+                  <svg class="icon icon--stop" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6h12v12H6z"/></svg>
+                  <span class="btn__label" data-timer-label>Start timer</span>
+                </button>
+                <p class="label" aria-live="polite">Logged today <span class="timer__today" data-timer-today>03:25:00</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="story story--currency" aria-labelledby="f2-title" data-reveal>
+            <h3 class="story__title" id="f2-title">Bill in your client’s currency.</h3>
+            <p class="story__text">Send invoices in dollars to clients abroad while your books stay in rupees. The rate is fixed on the day you issue it.</p>
+            <div class="demo currency" data-currency>
+              <fieldset class="seg-field">
+                <legend class="visually-hidden">Invoice currency</legend>
+                <div class="seg">
+                  <input class="seg__input visually-hidden" type="radio" autocomplete="off" name="currency" id="cur-inr" value="INR" checked>
+                  <label class="seg__label" for="cur-inr">INR ₹</label>
+                  <input class="seg__input visually-hidden" type="radio" autocomplete="off" name="currency" id="cur-usd" value="USD">
+                  <label class="seg__label" for="cur-usd">USD $</label>
+                  <span class="seg__thumb" aria-hidden="true"></span>
+                </div>
+              </fieldset>
+              <dl class="currency__lines">
+                <div><dt>Website redesign</dt><dd class="num" data-inr="127500">₹1,27,500.00</dd></div>
+                <div><dt>Icon set, <span class="num">24</span> icons</dt><dd class="num" data-inr="42500">₹42,500.00</dd></div>
+                <div class="currency__total"><dt>Total</dt><dd class="num" data-inr="170000">₹1,70,000.00</dd></div>
+              </dl>
+              <p class="label">Rate fixed on 15 Dec 2026: $1 = ₹85.00</p>
+            </div>
+          </article>
+
+          <article class="story story--reorder" aria-labelledby="f3-title" data-reveal>
+            <h3 class="story__title" id="f3-title">Put the work in the right order.</h3>
+            <p class="story__text">Drag line items into the order your client should read them. The PDF follows the list.</p>
+            <div class="demo">
+              <ol class="reorder" role="list" data-reorder>
+                <li class="reorder__item">
+                  <button class="reorder__handle" type="button" aria-label="Move Discovery workshop" aria-describedby="reorder-hint">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9h14M5 15h14"/></svg>
+                  </button>
+                  <span class="reorder__name">Discovery workshop</span>
+                  <span class="num">₹18,000</span>
+                </li>
+                <li class="reorder__item">
+                  <button class="reorder__handle" type="button" aria-label="Move Logo system" aria-describedby="reorder-hint">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9h14M5 15h14"/></svg>
+                  </button>
+                  <span class="reorder__name">Logo system</span>
+                  <span class="num">₹64,000</span>
+                </li>
+                <li class="reorder__item">
+                  <button class="reorder__handle" type="button" aria-label="Move Brand guidelines" aria-describedby="reorder-hint">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9h14M5 15h14"/></svg>
+                  </button>
+                  <span class="reorder__name">Brand guidelines</span>
+                  <span class="num">₹32,000</span>
+                </li>
+              </ol>
+              <p class="label" id="reorder-hint">Drag a handle, or focus it and press ↑ or ↓</p>
+              <p class="visually-hidden" aria-live="polite" data-reorder-status></p>
+            </div>
+          </article>
+
+          <article class="story story--remind" aria-labelledby="f4-title" data-reveal>
+            <h3 class="story__title" id="f4-title">Chase late payments, politely.</h3>
+            <p class="story__text">Choose when a reminder goes out after the due date. The client gets a short note and a payment link; you get a copy.</p>
+            <div class="demo remind" data-remind>
+              <div class="remind__controls">
+                <span class="label" id="remind-label">Remind after</span>
+                <div class="stepper" role="group" aria-labelledby="remind-label">
+                  <button class="stepper__btn" type="button" data-delta="-1" aria-label="One day sooner">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/></svg>
+                  </button>
+                  <p class="stepper__value" data-remind-days>3 days</p>
+                  <button class="stepper__btn" type="button" data-delta="1" aria-label="One day later">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5v14"/></svg>
+                  </button>
+                </div>
+              </div>
+              <ol class="remind__strip" role="list" aria-hidden="true" data-remind-strip></ol>
+              <p class="remind__out" aria-live="polite" data-remind-out>Reminder goes to Oxbow &amp; Ash on <span class="num">Sun 17 Jan</span>, <span class="num">3</span> days after the due date.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. How it works -->
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <p class="folio" aria-hidden="true"><span class="folio__page">B2</span><span>How it works</span><span class="folio__paper">Tally &amp; Thread, Tuesday 15 December 2026</span></p>
+        <div class="how__grid">
+          <div class="section-head how__head" data-reveal>
+            <h2 class="section-title" id="how-title">From timer to paid, in three steps.</h2>
+            <p class="section-lede">No setup call and no import wizard. Add a client, start a timer, and you are working.</p>
+          </div>
+          <div class="how__body" data-steps>
+            <div class="how__rail" aria-hidden="true"><span class="how__fill"></span></div>
+            <ol class="steps" role="list">
+              <li class="step">
+                <span class="step__num" aria-hidden="true">01</span>
+                <div>
+                  <h3 class="step__title">Log the hours</h3>
+                  <p>Run a timer while you work or enter time by hand. Every entry belongs to a client and a project, so nothing gets billed twice.</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__num" aria-hidden="true">02</span>
+                <div>
+                  <h3 class="step__title">Check the draft</h3>
+                  <p>At month end, your entries become line items on a draft invoice. Edit the wording, reorder the lines and add expenses.</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__num" aria-hidden="true">03</span>
+                <div>
+                  <h3 class="step__title">Send it, get paid</h3>
+                  <p>Send a GST-ready PDF with a UPI link and bank details. Reminders go out on the schedule you set.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Pricing, set as a rates table -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <p class="folio" aria-hidden="true"><span class="folio__page">B3</span><span>Pricing</span><span class="folio__paper">Tally &amp; Thread, Tuesday 15 December 2026</span></p>
+        <div class="pricing__head">
+          <div class="section-head" data-reveal>
+            <h2 class="section-title" id="pricing-title">Priced in rupees, billed plainly.</h2>
+            <p class="section-lede">Every plan includes GST invoices and time tracking. Prices exclude <span class="num">18%</span> GST.</p>
+          </div>
+          <fieldset class="seg-field pricing__toggle" data-reveal>
+            <legend class="visually-hidden">Billing period</legend>
+            <div class="seg">
+              <input class="seg__input visually-hidden" type="radio" autocomplete="off" name="billing" id="bill-monthly" value="monthly" checked>
+              <label class="seg__label" for="bill-monthly">Monthly</label>
+              <input class="seg__input visually-hidden" type="radio" autocomplete="off" name="billing" id="bill-yearly" value="yearly">
+              <label class="seg__label" for="bill-yearly">Yearly <span class="seg__note">2 months free</span></label>
+              <span class="seg__thumb" aria-hidden="true"></span>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="rates" data-pricing data-reveal>
+          <!-- Row labels for wide screens; each tier also carries its own for screen readers -->
+          <div class="rates__keys" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span>Active clients</span>
+            <span>Invoices a month</span>
+            <span>Currencies</span>
+            <span>Reminders and UPI links</span>
+            <span>Seats</span>
+            <span>Client sign-off on hours</span>
+            <span>Support</span>
+          </div>
+
+          <article class="tier" aria-labelledby="tier-sketch">
+            <div>
+              <h3 class="tier__name" id="tier-sketch">Sketch</h3>
+              <p class="tier__blurb">For your first few clients.</p>
+            </div>
+            <p class="tier__price"><span class="tier__cur">₹</span><span class="tier__amt" data-monthly="0" data-yearly="0">0</span></p>
+            <p class="label tier__note" data-note-monthly="Free, no card needed" data-note-yearly="Free, no card needed">Free, no card needed</p>
+            <div class="tier__action"><a class="btn btn--ghost tier__cta" href="#start"><span class="btn__label">Start on Sketch</span></a></div>
+            <p class="tier__fact"><span class="tier__key">Active clients</span> <span class="tier__val num">2</span></p>
+            <p class="tier__fact"><span class="tier__key">Invoices a month</span> <span class="tier__val num">5</span></p>
+            <p class="tier__fact"><span class="tier__key">Currencies</span> <span class="tier__val num">INR</span></p>
+            <p class="tier__fact"><span class="tier__key">Reminders and UPI links</span> <span class="tier__val tier__no"><span aria-hidden="true">—</span><span class="visually-hidden">Not included</span></span></p>
+            <p class="tier__fact"><span class="tier__key">Seats</span> <span class="tier__val num">1</span></p>
+            <p class="tier__fact"><span class="tier__key">Client sign-off on hours</span> <span class="tier__val tier__no"><span aria-hidden="true">—</span><span class="visually-hidden">Not included</span></span></p>
+            <p class="tier__fact"><span class="tier__key">Support</span> <span class="tier__val">Email</span></p>
+          </article>
+
+          <article class="tier tier--featured" aria-labelledby="tier-studio">
+            <div>
+              <h3 class="tier__name" id="tier-studio">Studio</h3>
+              <p class="tier__blurb">For a full-time freelance practice.</p>
+            </div>
+            <p class="tier__price"><span class="tier__cur">₹</span><span class="tier__amt" data-monthly="600" data-yearly="500">600</span></p>
+            <p class="label tier__note" data-note-monthly="Per month, billed monthly" data-note-yearly="Per month, ₹6,000 billed yearly">Per month, billed monthly</p>
+            <div class="tier__action"><a class="btn btn--green tier__cta" href="#start" data-magnetic><span class="btn__label">Start on Studio</span></a></div>
+            <p class="tier__fact"><span class="tier__key">Active clients</span> <span class="tier__val">Unlimited</span></p>
+            <p class="tier__fact"><span class="tier__key">Invoices a month</span> <span class="tier__val">Unlimited</span></p>
+            <p class="tier__fact"><span class="tier__key">Currencies</span> <span class="tier__val num">INR, USD, EUR, GBP</span></p>
+            <p class="tier__fact"><span class="tier__key">Reminders and UPI links</span> <span class="tier__val">Included</span></p>
+            <p class="tier__fact"><span class="tier__key">Seats</span> <span class="tier__val num">1</span></p>
+            <p class="tier__fact"><span class="tier__key">Client sign-off on hours</span> <span class="tier__val tier__no"><span aria-hidden="true">—</span><span class="visually-hidden">Not included</span></span></p>
+            <p class="tier__fact"><span class="tier__key">Support</span> <span class="tier__val">Email</span></p>
+          </article>
+
+          <article class="tier" aria-labelledby="tier-atelier">
+            <div>
+              <h3 class="tier__name" id="tier-atelier">Atelier</h3>
+              <p class="tier__blurb">For small studios sharing clients.</p>
+            </div>
+            <p class="tier__price"><span class="tier__cur">₹</span><span class="tier__amt" data-monthly="1500" data-yearly="1250">1,500</span></p>
+            <p class="label tier__note" data-note-monthly="Per month, billed monthly" data-note-yearly="Per month, ₹15,000 billed yearly">Per month, billed monthly</p>
+            <div class="tier__action"><a class="btn btn--ghost tier__cta" href="#start"><span class="btn__label">Start on Atelier</span></a></div>
+            <p class="tier__fact"><span class="tier__key">Active clients</span> <span class="tier__val">Unlimited</span></p>
+            <p class="tier__fact"><span class="tier__key">Invoices a month</span> <span class="tier__val">Unlimited</span></p>
+            <p class="tier__fact"><span class="tier__key">Currencies</span> <span class="tier__val num">INR, USD, EUR, GBP</span></p>
+            <p class="tier__fact"><span class="tier__key">Reminders and UPI links</span> <span class="tier__val">Included</span></p>
+            <p class="tier__fact"><span class="tier__key">Seats</span> <span class="tier__val num">5</span></p>
+            <p class="tier__fact"><span class="tier__key">Client sign-off on hours</span> <span class="tier__val">Included</span></p>
+            <p class="tier__fact"><span class="tier__key">Support</span> <span class="tier__val">Same day</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <p class="folio" aria-hidden="true"><span class="folio__page">B4</span><span>FAQ</span><span class="folio__paper">Tally &amp; Thread, Tuesday 15 December 2026</span></p>
+        <div class="faq__grid">
+          <div class="section-head" data-reveal>
+            <h2 class="section-title" id="faq-title">Before you sign up.</h2>
+            <p class="section-lede">Still unsure? Write in and a person replies within one working day.</p>
+          </div>
+          <div class="faq__list" data-accordion="single" data-reveal>
+            <div class="acc-item">
+              <h3 class="faq__q"><button class="acc-btn" type="button" id="faq-1-btn" aria-expanded="false" aria-controls="faq-1">
+                <span>Does it handle GST?</span>
+                <svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg>
+              </button></h3>
+              <div class="collapse" id="faq-1" role="region" aria-labelledby="faq-1-btn"><div><p class="faq__a">Yes. Add your GSTIN once and each invoice shows CGST and SGST, or IGST for clients in another state. SAC codes are saved per line item.</p></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="faq__q"><button class="acc-btn" type="button" id="faq-2-btn" aria-expanded="false" aria-controls="faq-2">
+                <span>Can I bill clients outside India?</span>
+                <svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg>
+              </button></h3>
+              <div class="collapse" id="faq-2" role="region" aria-labelledby="faq-2-btn"><div><p class="faq__a">Invoice in USD, EUR or GBP. Exports of services can go out under a Letter of Undertaking without GST, and we add the declaration to the PDF.</p></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="faq__q"><button class="acc-btn" type="button" id="faq-3-btn" aria-expanded="false" aria-controls="faq-3">
+                <span>How does time tracking work?</span>
+                <svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg>
+              </button></h3>
+              <div class="collapse" id="faq-3" role="region" aria-labelledby="faq-3-btn"><div><p class="faq__a">Start a timer in the browser, the desktop app or on your phone. Entries sync and roll into the next invoice for that client.</p></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="faq__q"><button class="acc-btn" type="button" id="faq-4-btn" aria-expanded="false" aria-controls="faq-4">
+                <span>What happens when the trial ends?</span>
+                <svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg>
+              </button></h3>
+              <div class="collapse" id="faq-4" role="region" aria-labelledby="faq-4-btn"><div><p class="faq__a">You move to Sketch, the free plan, unless you pick a paid one. Nothing is deleted and old invoices stay downloadable.</p></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="faq__q"><button class="acc-btn" type="button" id="faq-5-btn" aria-expanded="false" aria-controls="faq-5">
+                <span>Can I export my data?</span>
+                <svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg>
+              </button></h3>
+              <div class="collapse" id="faq-5" role="region" aria-labelledby="faq-5-btn"><div><p class="faq__a">Any time, as CSV or PDF. Invoices, clients and timesheets all come out in one file.</p></div></div>
+            </div>
+            <div class="acc-item">
+              <h3 class="faq__q"><button class="acc-btn" type="button" id="faq-6-btn" aria-expanded="false" aria-controls="faq-6">
+                <span>Do my clients need an account?</span>
+                <svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg>
+              </button></h3>
+              <div class="collapse" id="faq-6" role="region" aria-labelledby="faq-6-btn"><div><p class="faq__a">No. They get a link to view, download and pay the invoice. You see when they open it.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Final CTA: the paper's subscription coupon -->
+    <section class="cta" id="start" aria-labelledby="cta-title">
+      <div class="container cta__grid">
+        <div class="cta__copy" data-reveal>
+          <h2 class="cta__title" id="cta-title">Send your first invoice tonight.</h2>
+          <p class="cta__lede">Thirty days free, no card needed. Export your data whenever you like.</p>
+        </div>
+        <div class="coupon" data-reveal>
+          <form class="cta__form" novalidate data-signup>
+            <label class="label" for="signup-email">Email address</label>
+            <div class="cta__row">
+              <input class="field__input" id="signup-email" name="email" type="email" autocomplete="email" required aria-describedby="signup-error signup-hint">
+              <button class="btn btn--invert" type="submit" data-magnetic><span class="btn__label">Start free</span></button>
+            </div>
+            <p class="cta__error" id="signup-error" aria-live="polite"></p>
+            <p class="label cta__hint" id="signup-hint">We send a sign-in link. No newsletter unless you ask.</p>
+          </form>
+          <div class="cta__success" tabindex="-1" hidden data-signup-success>
+            <p class="cta__success-title">Check your inbox.</p>
+            <p>We sent a sign-in link to <strong data-signup-email></strong>. It works for <span class="num">30</span> minutes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer: colophon and links -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid" data-accordion>
+        <div class="footer__brand">
+          <a class="wordmark" href="#top">Tally <span class="wordmark__amp">&amp;</span> Thread</a>
+          <p>Invoicing and time tracking for freelance designers. Made in Pune.</p>
+          <p class="footer__colophon">Set in Fraunces, Instrument Sans and JetBrains Mono.</p>
+        </div>
+        <div class="foot-col acc-item">
+          <h2 class="foot-col__title">
+            <button class="acc-btn foot-col__btn" type="button" aria-expanded="false" aria-controls="fc-1">Product<svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg></button>
+            <span class="foot-col__text">Product</span>
+          </h2>
+          <div class="collapse" id="fc-1"><ul class="foot-col__list" role="list">
+            <li><a class="link" href="#features">Features</a></li>
+            <li><a class="link" href="#pricing">Pricing</a></li>
+            <li><a class="link" href="#">Changelog</a></li>
+            <li><a class="link" href="#">Roadmap</a></li>
+          </ul></div>
+        </div>
+        <div class="foot-col acc-item">
+          <h2 class="foot-col__title">
+            <button class="acc-btn foot-col__btn" type="button" aria-expanded="false" aria-controls="fc-2">Company<svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg></button>
+            <span class="foot-col__text">Company</span>
+          </h2>
+          <div class="collapse" id="fc-2"><ul class="foot-col__list" role="list">
+            <li><a class="link" href="#">About</a></li>
+            <li><a class="link" href="#">Journal</a></li>
+            <li><a class="link" href="#">Careers</a></li>
+            <li><a class="link" href="#">Contact</a></li>
+          </ul></div>
+        </div>
+        <div class="foot-col acc-item">
+          <h2 class="foot-col__title">
+            <button class="acc-btn foot-col__btn" type="button" aria-expanded="false" aria-controls="fc-3">Resources<svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg></button>
+            <span class="foot-col__text">Resources</span>
+          </h2>
+          <div class="collapse" id="fc-3"><ul class="foot-col__list" role="list">
+            <li><a class="link" href="#">GST guide</a></li>
+            <li><a class="link" href="#">Invoice templates</a></li>
+            <li><a class="link" href="#">Rate calculator</a></li>
+            <li><a class="link" href="#faq">Help centre</a></li>
+          </ul></div>
+        </div>
+        <div class="foot-col acc-item">
+          <h2 class="foot-col__title">
+            <button class="acc-btn foot-col__btn" type="button" aria-expanded="false" aria-controls="fc-4">Legal<svg class="icon acc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path class="acc-icon__v" d="M12 5v14"/></svg></button>
+            <span class="foot-col__text">Legal</span>
+          </h2>
+          <div class="collapse" id="fc-4"><ul class="foot-col__list" role="list">
+            <li><a class="link" href="#">Terms</a></li>
+            <li><a class="link" href="#">Privacy</a></li>
+            <li><a class="link" href="#">Security</a></li>
+            <li><a class="link" href="#">Cookies</a></li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p class="label">© 2026 Tally &amp; Thread. A fictional product.</p>
+        <a class="link label" href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
